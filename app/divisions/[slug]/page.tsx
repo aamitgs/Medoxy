@@ -7,6 +7,8 @@ import { ProductExplorer } from "@/components/ProductExplorer";
 import { SectionHeader } from "@/components/SectionHeader";
 import { divisions, products, site } from "@/data/site";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return divisions.map((division) => ({ slug: division.slug }));
 }

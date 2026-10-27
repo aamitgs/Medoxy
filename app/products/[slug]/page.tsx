@@ -11,6 +11,8 @@ import { ProductImageGallery } from "@/components/ProductImageGallery";
 import { SectionHeader } from "@/components/SectionHeader";
 import { divisions, products, site } from "@/data/site";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return products.map((product) => ({ slug: product.slug }));
 }

@@ -15,6 +15,8 @@ const formatDate = (date: string) =>
     timeZone: "UTC",
   });
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return articles.map((article) => ({ slug: article.slug }));
 }
