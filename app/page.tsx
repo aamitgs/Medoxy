@@ -111,17 +111,17 @@ export default function Home() {
       <JsonLd data={homepageSchema} />
       <section className="relative isolate overflow-hidden bg-[#071b35] text-white">
         <div className="absolute -left-36 top-36 h-96 w-96 rounded-full bg-medoxy-primary/25 blur-3xl" />
-        <div className="absolute -right-32 top-0 h-[32rem] w-[32rem] rounded-full bg-[#174b91]/40 blur-3xl" />
+        <div className="absolute -right-32 top-0 h-128 w-lg rounded-full bg-[#174b91]/40 blur-3xl" />
 
         <div className="container-grid relative grid min-h-[760px] items-center gap-14 py-20 lg:grid-cols-[1.04fr_.96fr] lg:py-24">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-blue-200">
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/6 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-blue-200">
               <span className="h-2 w-2 rounded-full bg-[#55d6a9]" />
               Pharmaceutical trading &amp; distribution
             </div>
             <h1 className="mt-7 text-5xl font-black leading-[0.98] tracking-[-0.055em] sm:text-6xl lg:text-[5rem]">
               Advancing healthcare through
-              <span className="block bg-gradient-to-r from-[#79a8ff] to-[#b7d2ff] bg-clip-text text-transparent">
+              <span className="block bg-linear-to-r from-[#79a8ff] to-[#b7d2ff] bg-clip-text text-transparent">
                 trusted partnerships.
               </span>
             </h1>
@@ -138,7 +138,7 @@ export default function Home() {
               </Link>
               <Link
                 href="/products"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/[0.06] px-6 py-4 font-black text-white backdrop-blur transition hover:border-white/40 hover:bg-white/10"
+                className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/6 px-6 py-4 font-black text-white backdrop-blur-sm transition hover:border-white/40 hover:bg-white/10"
               >
                 Explore products
               </Link>
@@ -156,9 +156,9 @@ export default function Home() {
           </div>
 
           <div className="relative mx-auto w-full max-w-[560px] lg:mx-0">
-            <div className="absolute -inset-5 rounded-[2.5rem] border border-white/10 bg-white/[0.035] backdrop-blur-sm" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-white shadow-[0_40px_100px_rgba(0,0,0,0.35)]">
-              <div className="relative aspect-[4/3] bg-[#eef4ff]">
+            <div className="absolute -inset-5 rounded-[2.5rem] border border-white/10 bg-white/[0.035] backdrop-blur-xs" />
+            <div className="relative overflow-hidden rounded-4xl border border-white/15 bg-white shadow-[0_40px_100px_rgba(0,0,0,0.35)]">
+              <div className="relative aspect-4/3 bg-[#eef4ff]">
                 <Image
                   src="/gastroenterology-hero.png"
                   alt="Clinical visualization of the digestive system representing Medoxy's gastroenterology portfolio"
@@ -167,7 +167,7 @@ export default function Home() {
                   sizes="(min-width: 1024px) 45vw, 90vw"
                   className="object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#071b35]/70 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-[#071b35]/70 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6">
                   <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-blue-200">Featured portfolio</p>
                   <p className="mt-2 text-2xl font-black text-white">Gastroenterology</p>
@@ -279,7 +279,7 @@ export default function Home() {
               ["02", "Review the portfolio", "Compare the listed catalogue fields and identify the records needed for your decision."],
               ["03", "Clarify the next step", "Medoxy can confirm what information is applicable and available for the defined request."],
             ].map(([number, title, text]) => (
-              <div key={number} className="grid gap-4 rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur sm:grid-cols-[auto_1fr] sm:items-center">
+              <div key={number} className="grid gap-4 rounded-2xl border border-white/10 bg-white/6 p-6 backdrop-blur-sm sm:grid-cols-[auto_1fr] sm:items-center">
                 <span className="grid h-14 w-14 place-items-center rounded-2xl bg-medoxy-primary text-lg font-black">{number}</span>
                 <div>
                   <h3 className="text-xl font-black">{title}</h3>

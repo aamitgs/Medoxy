@@ -38,9 +38,9 @@ export function ProductExplorer({ divisionSlug }: { divisionSlug?: string }) {
   return (
     <div className="grid gap-7">
       {!divisionSlug ? (
-        <div className="sticky top-[84px] z-30 -mx-4 overflow-x-auto border-y border-slate-100 bg-white/95 px-4 py-3 backdrop-blur md:mx-0 md:rounded-2xl md:border">
+        <div className="sticky top-[84px] z-30 -mx-4 overflow-x-auto border-y border-slate-100 bg-white/95 px-4 py-3 backdrop-blur-sm md:mx-0 md:rounded-2xl md:border">
           <div className="flex min-w-max gap-2">
-            <Link className="rounded-xl bg-[#071b35] px-4 py-2.5 text-sm font-black text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary" href="/divisions">Browse division</Link>
+            <Link className="rounded-xl bg-[#071b35] px-4 py-2.5 text-sm font-black text-white focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary" href="/divisions">Browse division</Link>
           </div>
         </div>
       ) : null}
@@ -52,7 +52,7 @@ export function ProductExplorer({ divisionSlug }: { divisionSlug?: string }) {
           <input
             id={searchId}
             type="search"
-            className="h-14 w-full rounded-xl border border-slate-300 bg-slate-50 pl-11 pr-4 text-sm outline-none transition focus:border-medoxy-primary focus:bg-white focus:ring-4 focus:ring-medoxy-primary/10"
+            className="h-14 w-full rounded-xl border border-slate-300 bg-slate-50 pl-11 pr-4 text-sm outline-hidden transition focus:border-medoxy-primary focus:bg-white focus:ring-4 focus:ring-medoxy-primary/10"
             placeholder="Search products by name, category, or composition..."
             value={query}
             onChange={(event) => setQuery(event.target.value)}
@@ -65,7 +65,7 @@ export function ProductExplorer({ divisionSlug }: { divisionSlug?: string }) {
               <button
                 key={item}
                 type="button"
-                className={`rounded-xl border px-4 py-2.5 text-sm font-black transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary ${active ? "border-medoxy-primary bg-medoxy-primary text-white shadow-[0_10px_24px_rgba(46,102,226,0.18)]" : "border-slate-300 bg-white text-[#071b35] hover:border-medoxy-primary"}`}
+                className={`rounded-xl border px-4 py-2.5 text-sm font-black transition focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary ${active ? "border-medoxy-primary bg-medoxy-primary text-white shadow-[0_10px_24px_rgba(46,102,226,0.18)]" : "border-slate-300 bg-white text-[#071b35] hover:border-medoxy-primary"}`}
                 onClick={() => setCategory(item)}
                 aria-pressed={active}
               >
@@ -77,7 +77,7 @@ export function ProductExplorer({ divisionSlug }: { divisionSlug?: string }) {
         <label htmlFor={sortId} className="flex items-center gap-3 rounded-xl border border-slate-300 bg-slate-50 px-4 transition focus-within:border-medoxy-primary focus-within:bg-white focus-within:ring-4 focus-within:ring-medoxy-primary/10">
           <span className="sr-only">Sort products</span>
           <SlidersHorizontal size={18} className="text-medoxy-primary" aria-hidden="true" />
-          <select id={sortId} className="h-12 flex-1 bg-transparent text-sm font-semibold outline-none" value={sort} onChange={(event) => setSort(event.target.value)}>
+          <select id={sortId} className="h-12 flex-1 bg-transparent text-sm font-semibold outline-hidden" value={sort} onChange={(event) => setSort(event.target.value)}>
             <option value="latest">Latest</option>
             <option value="az">A-Z</option>
             <option value="popular">Popular</option>

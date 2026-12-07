@@ -181,7 +181,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           </div>
 
           <details className="group mx-auto mt-10 w-full max-w-6xl overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-[0_18px_55px_rgba(7,27,53,.09)]">
-            <summary className="flex cursor-pointer list-none items-center justify-between bg-gradient-to-r from-[#f3f7ff] via-white to-white px-6 py-6 marker:hidden md:px-10 md:py-8">
+            <summary className="flex cursor-pointer list-none items-center justify-between bg-linear-to-r from-[#f3f7ff] via-white to-white px-6 py-6 marker:hidden md:px-10 md:py-8">
               <div>
                 <p className="text-xs font-black uppercase tracking-[.18em] text-medoxy-primary">Catalogue information</p>
                 <h2 className="mt-2 text-2xl font-black text-medoxy-text md:text-3xl">Product fields for initial trade review</h2>

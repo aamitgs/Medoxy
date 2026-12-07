@@ -28,7 +28,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body className="font-sans">
         <a
           href="#main-content"
-          className="sr-only z-[100] rounded-lg bg-white px-4 py-3 font-bold text-[#071b35] shadow-lg focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+          className="sr-only z-100 rounded-lg bg-white px-4 py-3 font-bold text-[#071b35] shadow-lg focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
         >
           Skip to main content
         </a>

@@ -21,8 +21,8 @@ export default function GalleryPage() {
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {galleryProducts.map((product) => (
             <figure key={product.slug} className="overflow-hidden card">
-              <Link href={`/products/${product.slug}`} className="group block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary" aria-label={`View catalogue details for ${product.name}`}>
-                <div className="relative aspect-[4/3] bg-white">
+              <Link href={`/products/${product.slug}`} className="group block focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary" aria-label={`View catalogue details for ${product.name}`}>
+                <div className="relative aspect-4/3 bg-white">
                   <Image
                     src={product.image}
                     alt={`Front pack image for ${product.name}`}

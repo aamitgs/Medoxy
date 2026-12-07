@@ -66,10 +66,10 @@ export default function EditorialPolicyPage() {
           ))}
         </div>
         <div className="mt-8 flex flex-wrap gap-4">
-          <Link href="/contact" className="rounded-xl bg-medoxy-primary px-5 py-3 font-black text-white hover:bg-blue-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary">
+          <Link href="/contact" className="rounded-xl bg-medoxy-primary px-5 py-3 font-black text-white hover:bg-blue-800 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary">
             Contact Medoxy
           </Link>
-          <Link href="/privacy" className="rounded-xl border border-slate-300 px-5 py-3 font-black text-medoxy-text hover:border-medoxy-primary hover:text-medoxy-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary">
+          <Link href="/privacy" className="rounded-xl border border-slate-300 px-5 py-3 font-black text-medoxy-text hover:border-medoxy-primary hover:text-medoxy-primary focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary">
             Privacy policy
           </Link>
         </div>

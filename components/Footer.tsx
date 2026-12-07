@@ -31,11 +31,11 @@ export function Footer() {
     <>
     <FooterNotes />
     <footer className="relative overflow-hidden bg-[#06172d] text-white">
-      <div className="absolute -right-36 top-20 h-[30rem] w-[30rem] rounded-full bg-medoxy-primary/15 blur-3xl" />
+      <div className="absolute -right-36 top-20 h-120 w-120 rounded-full bg-medoxy-primary/15 blur-3xl" />
 
       <div className="container-grid relative pt-5">
         <div className="relative translate-y-12 overflow-hidden rounded-[30px] bg-medoxy-primary p-7 shadow-[0_30px_80px_rgba(0,0,0,0.25)] sm:p-9 lg:p-12">
-          <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full border-[48px] border-white/[0.07]" />
+          <div className="absolute -right-24 -top-24 h-72 w-72 rounded-full border-48 border-white/[0.07]" />
           <div className="relative grid items-center gap-8 lg:grid-cols-[1fr_auto]">
             <div>
               <p className="text-xs font-black uppercase tracking-[0.22em] text-blue-100">Build the next partnership</p>
@@ -57,7 +57,7 @@ export function Footer() {
               </Link>
               <Link
                 href="/products"
-                className="inline-flex min-w-48 items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-4 font-black text-white backdrop-blur transition hover:bg-white/15"
+                className="inline-flex min-w-48 items-center justify-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-4 font-black text-white backdrop-blur-sm transition hover:bg-white/15"
               >
                 View products
               </Link>
@@ -112,14 +112,14 @@ export function Footer() {
             <p className="mb-5 text-xs font-black uppercase tracking-[0.2em] text-blue-300">Contact</p>
             <div className="grid gap-4 text-sm text-slate-400">
               <a
-                className="group flex items-start gap-3 rounded-xl border border-white/[0.08] bg-white/[0.04] p-3.5 transition hover:border-medoxy-primary/50 hover:bg-white/[0.07] hover:text-white"
+                className="group flex items-start gap-3 rounded-xl border border-white/8 bg-white/4 p-3.5 transition hover:border-medoxy-primary/50 hover:bg-white/[0.07] hover:text-white"
                 href={`mailto:${site.email}`}
               >
                 <Mail size={17} className="mt-0.5 shrink-0 text-blue-300" />
                 <span className="break-all">{site.email}</span>
               </a>
               <a
-                className="group flex items-center gap-3 rounded-xl border border-white/[0.08] bg-white/[0.04] p-3.5 transition hover:border-medoxy-primary/50 hover:bg-white/[0.07] hover:text-white"
+                className="group flex items-center gap-3 rounded-xl border border-white/8 bg-white/4 p-3.5 transition hover:border-medoxy-primary/50 hover:bg-white/[0.07] hover:text-white"
                 href={`tel:${site.phone.replace(/\s/g, "")}`}
               >
                 <Phone size={17} className="shrink-0 text-blue-300" />
@@ -134,7 +134,7 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="relative border-t border-white/[0.08]">
+      <div className="relative border-t border-white/8">
         <div className="container-grid flex flex-col items-center justify-between gap-4 py-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
           <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
           <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label="Legal links">

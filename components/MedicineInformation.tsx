@@ -61,7 +61,7 @@ export function MedicineInformation({
               {catalogueFields.map(([label, value]) => (
                 <div key={label} className="px-6 py-4 md:grid md:grid-cols-[180px_minmax(0,1fr)] md:gap-6 md:px-8">
                   <dt className="text-xs font-black uppercase tracking-[.08em] text-medoxy-muted">{label}</dt>
-                  <dd className="mt-1 break-words font-bold leading-7 text-medoxy-text md:mt-0">{value}</dd>
+                  <dd className="mt-1 wrap-break-word font-bold leading-7 text-medoxy-text md:mt-0">{value}</dd>
                 </div>
               ))}
             </dl>

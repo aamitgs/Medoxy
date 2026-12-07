@@ -73,8 +73,8 @@ export function InquiryForm({
   }
 
   const inputClass = premium
-    ? "h-14 w-full rounded-xl border border-slate-300 bg-[#f8fafc] px-4 text-sm font-medium text-[#071b35] outline-none transition placeholder:text-slate-500 hover:border-slate-400 focus:border-medoxy-primary focus:bg-white focus:ring-4 focus:ring-medoxy-primary/10"
-    : "h-12 w-full rounded-lg border border-medoxy-border px-4 outline-none focus:border-medoxy-primary";
+    ? "h-14 w-full rounded-xl border border-slate-300 bg-[#f8fafc] px-4 text-sm font-medium text-[#071b35] outline-hidden transition placeholder:text-slate-500 hover:border-slate-400 focus:border-medoxy-primary focus:bg-white focus:ring-4 focus:ring-medoxy-primary/10"
+    : "h-12 w-full rounded-lg border border-medoxy-border px-4 outline-hidden focus:border-medoxy-primary";
   const labelClass = premium
     ? "text-xs font-bold uppercase tracking-wider text-slate-600"
     : "sr-only";
@@ -129,15 +129,15 @@ export function InquiryForm({
         <span className={labelClass}>How can we help? *</span>
         <textarea required name="message" placeholder={careerMode ? "Share your relevant experience, location, and the type of opportunity you are seeking..." : premium ? "Tell us about your requirements, market, or product interest..." : "Message"} rows={5} className={`${inputClass} h-auto min-h-36 resize-y py-4 leading-6`} />
       </label>
-      <div className="absolute -left-[10000px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
+      <div className="absolute left-[-10000px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
         <label htmlFor={honeypotId}>Leave this field blank</label>
         <input id={honeypotId} name="website" type="text" tabIndex={-1} autoComplete="off" />
       </div>
       <label className="flex items-start gap-3 text-sm leading-6 text-slate-600">
-        <input required name="privacyConsent" type="checkbox" value="true" className="mt-1 h-4 w-4 shrink-0 rounded border-slate-400 text-medoxy-primary accent-medoxy-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary" />
+        <input required name="privacyConsent" type="checkbox" value="true" className="mt-1 h-4 w-4 shrink-0 rounded-sm border-slate-400 text-medoxy-primary accent-medoxy-primary focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary" />
         <span>I agree to the <Link href="/privacy" className="font-bold text-medoxy-primary underline decoration-medoxy-primary/40 underline-offset-2 hover:decoration-medoxy-primary">Privacy Policy</Link> and consent to being contacted about this inquiry. *</span>
       </label>
-      <button type="submit" disabled={status === "loading"} aria-busy={status === "loading"} className={`inline-flex h-14 items-center justify-center gap-2 rounded-xl px-6 font-black text-white shadow-lg transition hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary disabled:translate-y-0 disabled:opacity-60 ${premium ? "bg-[#071b35] shadow-[#071b35]/20 hover:bg-medoxy-primary" : "h-12 bg-medoxy-secondary hover:bg-red-700"}`}>
+      <button type="submit" disabled={status === "loading"} aria-busy={status === "loading"} className={`inline-flex h-14 items-center justify-center gap-2 rounded-xl px-6 font-black text-white shadow-lg transition hover:-translate-y-0.5 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary disabled:translate-y-0 disabled:opacity-60 ${premium ? "bg-[#071b35] shadow-[#071b35]/20 hover:bg-medoxy-primary" : "h-12 bg-medoxy-secondary hover:bg-red-700"}`}>
         <Send size={18} aria-hidden="true" />
         {status === "loading" ? "Sending..." : "Send Inquiry"}
       </button>

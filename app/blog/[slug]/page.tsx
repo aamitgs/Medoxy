@@ -179,7 +179,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
                   ) : null}
                   {sectionSources.length ? (
                     <aside className="not-prose mt-5 rounded-xl border border-blue-100 bg-blue-50/60 p-4" aria-label={`Sources for ${section.heading}`}>
-                      <p className="text-xs font-black uppercase tracking-[.1em] text-medoxy-primary">Primary reference{sectionSources.length > 1 ? "s" : ""}</p>
+                      <p className="text-xs font-black uppercase tracking-widest text-medoxy-primary">Primary reference{sectionSources.length > 1 ? "s" : ""}</p>
                       <ul className="mt-2 grid gap-2">
                         {sectionSources.map((source) => (
                           <li key={source.id}>

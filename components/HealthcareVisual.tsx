@@ -42,7 +42,7 @@ export function HealthcareVisual({
       <div className="absolute -left-10 bottom-10 h-52 w-52 rounded-full bg-white/80 blur-2xl" />
       {isHero ? (
         <>
-          <div className="absolute inset-x-0 top-24 mx-auto h-[14rem] max-w-[34rem] rounded-[3rem] bg-gradient-to-r from-white/90 via-medoxy-primary/10 to-white/90 shadow-[0_40px_120px_rgba(15,23,42,0.08)]" />
+          <div className="absolute inset-x-0 top-24 mx-auto h-56 max-w-136 rounded-[3rem] bg-linear-to-r from-white/90 via-medoxy-primary/10 to-white/90 shadow-[0_40px_120px_rgba(15,23,42,0.08)]" />
           <div className="absolute right-12 top-10 grid gap-3 text-white/80">
             <span className="block h-3 w-3 rounded-full bg-medoxy-primary shadow-soft" />
             <span className="block h-3 w-3 rounded-full bg-medoxy-secondary shadow-soft" />
@@ -69,7 +69,7 @@ export function HealthcareVisual({
         {isHero ? (
           <div className="relative mx-auto flex flex-1 items-center justify-center py-6">
             <div className="absolute inset-x-0 top-10 mx-auto h-48 w-full max-w-2xl rounded-[2.5rem] border border-white/70 bg-white/70 shadow-[0_50px_120px_rgba(46,102,226,0.12)] blur-2xl" />
-            <div className="relative z-10 flex h-[22rem] w-[22rem] items-center justify-center rounded-full border border-white/80 bg-white/95 shadow-[0_28px_80px_rgba(15,23,42,0.18)]">
+            <div className="relative z-10 flex h-88 w-88 items-center justify-center rounded-full border border-white/80 bg-white/95 shadow-[0_28px_80px_rgba(15,23,42,0.18)]">
               <div className="flex h-44 w-44 items-center justify-center rounded-full border border-medoxy-border/60 bg-white text-medoxy-primary shadow-xl">
                 <MedoxyLogo className="h-24 w-24" />
               </div>
@@ -95,7 +95,7 @@ export function HealthcareVisual({
         )}
 
         <div className={clsx(
-          "rounded-[1.75rem] border border-medoxy-border bg-white/92 p-6 backdrop-blur transition-all duration-300",
+          "rounded-[1.75rem] border border-medoxy-border bg-white/92 p-6 backdrop-blur-sm transition-all duration-300",
           isHero ? "shadow-soft" : "shadow-none",
         )}>
           <p className="text-sm font-black uppercase tracking-[0.3em] text-medoxy-primary">{subtitle || "Quality Assured"}</p>

@@ -82,7 +82,7 @@ export default function ContactPage() {
                 <iframe
                   title="Medoxy Healthcare Gurgaon map"
                   src="https://www.google.com/maps?q=Bhondsi%20Gurgaon%20Haryana%20122102%20India&output=embed"
-                  className="h-72 w-full rounded-[22px] border-0 grayscale-[20%]"
+                  className="h-72 w-full rounded-[22px] border-0 grayscale-20"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
                 />

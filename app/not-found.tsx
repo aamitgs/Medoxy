@@ -30,7 +30,7 @@ export default function NotFound() {
 
           <Link
             href="/"
-            className="mt-8 inline-flex items-center gap-2 rounded-xl bg-medoxy-primary px-6 py-3.5 font-black text-white transition hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary"
+            className="mt-8 inline-flex items-center gap-2 rounded-xl bg-medoxy-primary px-6 py-3.5 font-black text-white transition hover:bg-blue-700 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-medoxy-primary"
           >
             <Home size={18} aria-hidden="true" />
             Return home
