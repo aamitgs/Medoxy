@@ -56,7 +56,7 @@ export function SocialLinks({ tone = "light" }: { tone?: "light" | "dark" }) {
         return (
           <a
             key={item.label}
-            className={`grid h-10 w-10 place-items-center rounded-lg border transition ${baseClass}`}
+            className={`grid h-11 w-11 place-items-center rounded-lg border transition ${baseClass}`}
             href={item.href}
             target="_blank"
             rel="noreferrer"
