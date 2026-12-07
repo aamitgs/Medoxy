@@ -40,7 +40,7 @@ export function ProductExplorer({ divisionSlug }: { divisionSlug?: string }) {
       {!divisionSlug ? (
         <div className="sticky top-[84px] z-30 -mx-4 overflow-x-auto border-y border-slate-100 bg-white/95 px-4 py-3 backdrop-blur-sm md:mx-0 md:rounded-2xl md:border">
           <div className="flex min-w-max gap-2">
-            <Link className="rounded-xl bg-[#071b35] px-4 py-2.5 text-sm font-black text-white focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary" href="/divisions">Browse division</Link>
+            <Link className="inline-flex min-h-11 items-center rounded-xl bg-[#071b35] px-4 text-sm font-black text-white focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary" href="/divisions">Browse division</Link>
           </div>
         </div>
       ) : null}

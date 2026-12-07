@@ -113,12 +113,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
       <section className="border-b border-slate-200 bg-white py-6 md:py-10">
         <div className="container-grid">
-          <nav className="mb-6 text-sm font-semibold text-medoxy-muted" aria-label="Breadcrumb">
-            <Link href="/">Home</Link> <span className="mx-2 text-slate-300">/</span>
-            <Link href="/products">Products</Link> <span className="mx-2 text-slate-300">/</span>
+          <nav className="mb-2 flex flex-wrap items-center text-sm font-semibold text-medoxy-muted" aria-label="Breadcrumb">
+            <Link className="inline-flex min-h-11 items-center" href="/">Home</Link> <span className="mx-2 text-slate-300">/</span>
+            <Link className="inline-flex min-h-11 items-center" href="/products">Products</Link> <span className="mx-2 text-slate-300">/</span>
             {division ? (
               <>
-                <Link href={`/divisions/${division.slug}`}>{division.name}</Link>{" "}
+                <Link className="inline-flex min-h-11 items-center" href={`/divisions/${division.slug}`}>{division.name}</Link>{" "}
                 <span className="mx-2 text-slate-300">/</span>
               </>
             ) : null}

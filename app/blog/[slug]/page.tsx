@@ -126,9 +126,9 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
 
       <section className="section-pad article-page">
         <div className="container-grid max-w-4xl">
-          <nav className="mb-7 text-sm font-bold text-medoxy-muted" aria-label="Breadcrumb">
-            <Link href="/">Home</Link> <span className="mx-2">/</span>
-            <Link href="/blog">Blog</Link> <span className="mx-2">/</span>
+          <nav className="mb-3 flex flex-wrap items-center text-sm font-bold text-medoxy-muted" aria-label="Breadcrumb">
+            <Link className="inline-flex min-h-11 items-center" href="/">Home</Link> <span className="mx-2">/</span>
+            <Link className="inline-flex min-h-11 items-center" href="/blog">Blog</Link> <span className="mx-2">/</span>
             <span aria-current="page">{article.title}</span>
           </nav>
 
@@ -149,7 +149,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           <div className="mt-7 flex flex-wrap gap-x-7 gap-y-3 border-y border-slate-200 py-5 text-sm font-bold text-medoxy-muted">
             <span className="inline-flex items-center gap-2">
               <Building2 size={17} className="text-medoxy-primary" />
-              By <Link href="/about" rel="author" className="text-medoxy-text underline decoration-slate-300 underline-offset-4">{article.author.name}</Link>
+              By <Link href="/about" rel="author" className="inline-flex min-h-11 items-center text-medoxy-text underline decoration-slate-300 underline-offset-4">{article.author.name}</Link>
             </span>
             <span className="inline-flex items-center gap-2">
               <CalendarDays size={17} className="text-medoxy-primary" />

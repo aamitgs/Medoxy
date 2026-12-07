@@ -82,9 +82,9 @@ export default async function DivisionDetailPage({ params }: { params: Promise<{
       <section className="section-pad detail-hero">
         <div className="container-grid grid gap-10 lg:grid-cols-[1fr_.82fr]">
           <div>
-            <nav className="mb-5 text-sm font-bold text-medoxy-muted" aria-label="Breadcrumb">
-              <Link href="/">Home</Link> <span className="mx-2">/</span>
-              <Link href="/divisions">Divisions</Link> <span className="mx-2">/</span>
+            <nav className="mb-2 flex flex-wrap items-center text-sm font-bold text-medoxy-muted" aria-label="Breadcrumb">
+              <Link className="inline-flex min-h-11 items-center" href="/">Home</Link> <span className="mx-2">/</span>
+              <Link className="inline-flex min-h-11 items-center" href="/divisions">Divisions</Link> <span className="mx-2">/</span>
               <span aria-current="page">{division.name}</span>
             </nav>
             <Badge tone="blue">Product division</Badge>

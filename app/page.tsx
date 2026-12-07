@@ -248,7 +248,7 @@ export default function Home() {
                 Gastroenterology products, clearly presented.
               </h2>
             </div>
-            <Link href="/products" className="group inline-flex shrink-0 items-center gap-2 font-black text-medoxy-primary">
+            <Link href="/products" className="group inline-flex min-h-11 shrink-0 items-center gap-2 font-black text-medoxy-primary">
               View full portfolio <ArrowRight size={18} className="transition group-hover:translate-x-1" />
             </Link>
           </div>
@@ -298,7 +298,7 @@ export default function Home() {
               <p className="text-xs font-black uppercase tracking-[0.22em] text-medoxy-primary">Industry perspective</p>
               <h2 className="mt-4 max-w-2xl text-4xl font-black tracking-[-0.04em] text-[#071b35] md:text-5xl">Insights for modern healthcare partnerships.</h2>
             </div>
-            <Link href="/blog" className="group inline-flex shrink-0 items-center gap-2 font-black text-medoxy-primary">
+            <Link href="/blog" className="group inline-flex min-h-11 shrink-0 items-center gap-2 font-black text-medoxy-primary">
               Explore all insights <ArrowRight size={18} className="transition group-hover:translate-x-1" />
             </Link>
           </div>
