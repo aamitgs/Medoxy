@@ -5,3 +5,7 @@ out
 .env
 .env*.local
 npm-debug.log*
+
+# macOS / TypeScript build artifacts
+.DS_Store
+*.tsbuildinfo
