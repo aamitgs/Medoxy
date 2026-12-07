@@ -86,12 +86,12 @@ export function MedicineInformation({
               <p className="mt-2 text-sm font-semibold leading-6 text-medoxy-muted">
                 General references only; neither confirms this product&apos;s authorization or quality status.
               </p>
-              <div className="mt-4 grid gap-3 text-sm font-black">
+              <div className="mt-3 grid gap-1 text-sm font-black">
                 <a
                   href="https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/Drugs-Rules/"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-start gap-2 text-medoxy-primary underline decoration-blue-300 underline-offset-4"
+                  className="inline-flex min-h-11 items-center gap-2 text-medoxy-primary underline decoration-blue-300 underline-offset-4"
                 >
                   CDSCO: Drugs Rules and amendments <ExternalLink className="mt-0.5 shrink-0" size={15} aria-hidden="true" />
                 </a>
@@ -99,7 +99,7 @@ export function MedicineInformation({
                   href="https://www.who.int/publications/m/item/trs-1025-annex-7"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-start gap-2 text-medoxy-primary underline decoration-blue-300 underline-offset-4"
+                  className="inline-flex min-h-11 items-center gap-2 text-medoxy-primary underline decoration-blue-300 underline-offset-4"
                 >
                   WHO: Good storage and distribution practices <ExternalLink className="mt-0.5 shrink-0" size={15} aria-hidden="true" />
                 </a>
