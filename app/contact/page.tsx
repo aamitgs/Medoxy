@@ -39,8 +39,8 @@ export default function ContactPage() {
 
       <section className="relative -mt-20 pb-24 md:-mt-24 md:pb-32">
         <div className="container-grid">
-          <div className="grid items-start gap-6 lg:grid-cols-[0.78fr_1.22fr]">
-            <div className="grid gap-5">
+          <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[0.78fr_1.22fr]">
+            <div className="grid grid-cols-1 gap-5">
               <div className="rounded-[28px] border border-white/60 bg-white p-7 shadow-[0_24px_70px_rgba(7,27,53,0.12)] md:p-8">
                 <p className="text-xs font-black uppercase tracking-[0.2em] text-medoxy-primary">Direct contact</p>
                 <h2 className="mt-3 text-2xl font-black tracking-tight text-[#071b35]">Speak with our team</h2>
@@ -72,7 +72,7 @@ export default function ContactPage() {
                     </div>
                   </div>
                 </div>
-                <div className="mt-6 flex items-center justify-between gap-4">
+                <div className="mt-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
                   <span className="text-xs font-bold uppercase tracking-wider text-slate-600">Follow Medoxy</span>
                   <SocialLinks tone="dark" />
                 </div>
