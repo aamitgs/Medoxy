@@ -173,16 +173,16 @@ export default function Home() {
                   <p className="mt-2 text-2xl font-black text-white">Gastroenterology</p>
                 </div>
               </div>
-              <div className="grid grid-cols-2 divide-x divide-slate-100 bg-white p-5">
-                {stats.map((stat) => (
-                  <div key={stat.label} className="px-4 first:pl-1 last:pr-1">
+              <div className="grid grid-cols-2 gap-y-5 bg-white p-6">
+                {stats.map((stat, index) => (
+                  <div key={stat.label} className={index % 2 === 0 ? "pr-4" : "border-l border-slate-100 pl-6"}>
                     <p className="text-3xl font-black tracking-tight text-[#071b35]">{stat.value}</p>
                     <p className="mt-1 text-xs font-bold uppercase tracking-wider text-slate-400">{stat.label}</p>
                   </div>
                 ))}
               </div>
             </div>
-            <div className="absolute -bottom-7 -left-7 hidden items-center gap-3 rounded-2xl border border-white/60 bg-white p-4 shadow-[0_20px_50px_rgba(0,0,0,0.18)] sm:flex">
+            <div className="absolute -left-7 top-8 hidden items-center gap-3 rounded-2xl border border-white/60 bg-white p-4 shadow-[0_20px_50px_rgba(0,0,0,0.18)] sm:flex">
               <span className="grid h-11 w-11 place-items-center rounded-xl bg-green-50 text-emerald-600">
                 <PackageCheck size={22} />
               </span>
