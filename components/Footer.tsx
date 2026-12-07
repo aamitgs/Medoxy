@@ -86,9 +86,9 @@ export function Footer() {
 
           <div>
             <p className="mb-5 text-xs font-black uppercase tracking-[0.2em] text-blue-300">Company</p>
-            <nav className="grid gap-3.5 text-sm text-slate-400" aria-label="Footer company links">
+            <nav className="grid gap-0 text-sm text-slate-400 lg:gap-1" aria-label="Footer company links">
               {companyLinks.map((item) => (
-                <Link className="group inline-flex items-center gap-2 transition hover:text-white" key={item.href} href={item.href}>
+                <Link className="group inline-flex min-h-11 items-center gap-2 transition hover:text-white" key={item.href} href={item.href}>
                   {item.label}
                   <ArrowUpRight size={13} className="opacity-0 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:opacity-100" />
                 </Link>
@@ -98,12 +98,12 @@ export function Footer() {
 
           <div>
             <p className="mb-5 text-xs font-black uppercase tracking-[0.2em] text-blue-300">Resources</p>
-            <nav className="grid gap-3.5 text-sm text-slate-400" aria-label="Footer resource links">
+            <nav className="grid gap-0 text-sm text-slate-400 lg:gap-1" aria-label="Footer resource links">
               {resourceLinks.map((item) => (
-                <Link className="transition hover:text-white" key={item.href} href={item.href}>{item.label}</Link>
+                <Link className="inline-flex min-h-11 items-center transition hover:text-white" key={item.href} href={item.href}>{item.label}</Link>
               ))}
               {divisions.map((division) => (
-                <Link className="transition hover:text-white" key={division.slug} href={`/divisions/${division.slug}`}>{division.name} Division</Link>
+                <Link className="inline-flex min-h-11 items-center transition hover:text-white" key={division.slug} href={`/divisions/${division.slug}`}>{division.name} Division</Link>
               ))}
             </nav>
           </div>
@@ -137,15 +137,15 @@ export function Footer() {
       <div className="relative border-t border-white/8">
         <div className="container-grid flex flex-col items-center justify-between gap-4 py-6 text-center text-xs text-slate-500 sm:flex-row sm:text-left">
           <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
-          <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2" aria-label="Legal links">
-            <Link className="transition hover:text-white" href="/privacy">Privacy Policy</Link>
-            <Link className="transition hover:text-white" href="/terms">Terms &amp; Disclaimer</Link>
-            <Link className="transition hover:text-white" href="/editorial-policy">Content Policy</Link>
-            <Link className="transition hover:text-white" href="/sitemap.xml">Sitemap</Link>
+          <nav className="flex flex-wrap justify-center gap-x-5" aria-label="Legal links">
+            <Link className="inline-flex min-h-11 items-center transition hover:text-white" href="/privacy">Privacy Policy</Link>
+            <Link className="inline-flex min-h-11 items-center transition hover:text-white" href="/terms">Terms &amp; Disclaimer</Link>
+            <Link className="inline-flex min-h-11 items-center transition hover:text-white" href="/editorial-policy">Content Policy</Link>
+            <Link className="inline-flex min-h-11 items-center transition hover:text-white" href="/sitemap.xml">Sitemap</Link>
           </nav>
           <p>
             Made by{" "}
-            <a className="font-bold text-slate-300 transition hover:text-white" href="https://www.edata4you.com/" target="_blank" rel="noreferrer">
+            <a className="inline-flex min-h-11 items-center font-bold text-slate-300 transition hover:text-white" href="https://www.edata4you.com/" target="_blank" rel="noreferrer">
               eData4You
             </a>
           </p>
