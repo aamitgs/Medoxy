@@ -36,9 +36,9 @@ export default function CertificationsPage() {
           <p className="mt-3">
             The World Health Organization publishes guidance on good storage and distribution practices, while India&apos;s Central Drugs Standard Control Organization publishes applicable Acts, Rules, and notices. Requirements should be verified against current official material and qualified advice for the specific transaction.
           </p>
-          <div className="mt-4 flex flex-wrap gap-4 font-bold text-medoxy-primary">
-            <Link href="https://www.who.int/publications/m/item/trs-1025-annex-7" target="_blank" rel="noreferrer">WHO storage and distribution guidance</Link>
-            <Link href="https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/" target="_blank" rel="noreferrer">CDSCO Acts and Rules</Link>
+          <div className="mt-3 flex flex-wrap gap-x-4 font-bold text-medoxy-primary">
+            <Link className="inline-flex min-h-11 items-center" href="https://www.who.int/publications/m/item/trs-1025-annex-7" target="_blank" rel="noreferrer">WHO storage and distribution guidance</Link>
+            <Link className="inline-flex min-h-11 items-center" href="https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/" target="_blank" rel="noreferrer">CDSCO Acts and Rules</Link>
           </div>
         </div>
       </div>

@@ -65,7 +65,7 @@ export function ProductExplorer({ divisionSlug }: { divisionSlug?: string }) {
               <button
                 key={item}
                 type="button"
-                className={`rounded-xl border px-4 py-2.5 text-sm font-black transition focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary ${active ? "border-medoxy-primary bg-medoxy-primary text-white shadow-[0_10px_24px_rgba(46,102,226,0.18)]" : "border-slate-300 bg-white text-[#071b35] hover:border-medoxy-primary"}`}
+                className={`inline-flex min-h-11 items-center rounded-xl border px-4 text-sm font-black transition focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-medoxy-primary ${active ? "border-medoxy-primary bg-medoxy-primary text-white shadow-[0_10px_24px_rgba(46,102,226,0.18)]" : "border-slate-300 bg-white text-[#071b35] hover:border-medoxy-primary"}`}
                 onClick={() => setCategory(item)}
                 aria-pressed={active}
               >

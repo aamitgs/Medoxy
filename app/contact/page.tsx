@@ -95,7 +95,7 @@ export default function ContactPage() {
                     href="https://www.google.com/maps/search/?api=1&query=Bhondsi+Gurgaon+Haryana+122102+India"
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2 text-sm font-bold text-medoxy-primary"
+                    className="inline-flex min-h-11 items-center gap-2 text-sm font-bold text-medoxy-primary"
                   >
                     Get directions <ArrowUpRight size={16} />
                   </a>
