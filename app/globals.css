@@ -177,6 +177,10 @@
   color: white;
 }
 
+.article-page > .container-grid > nav {
+  color: #cbd5e1;
+}
+
 .article-page > .container-grid > p {
   color: #cbd5e1;
 }
