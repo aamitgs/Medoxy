@@ -133,7 +133,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           </nav>
 
           <Badge>{article.category}</Badge>
-          <h1 className="mt-5 text-5xl font-black leading-tight text-medoxy-text md:text-7xl">{article.title}</h1>
+          <h1 className="mt-5 text-4xl font-black leading-tight text-medoxy-text [overflow-wrap:anywhere] sm:text-5xl md:text-7xl">{article.title}</h1>
           <p className="mt-6 text-xl leading-8 text-medoxy-muted">{article.excerpt}</p>
 
           <Image

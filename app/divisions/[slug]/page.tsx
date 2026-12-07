@@ -88,7 +88,7 @@ export default async function DivisionDetailPage({ params }: { params: Promise<{
               <span aria-current="page">{division.name}</span>
             </nav>
             <Badge tone="blue">Product division</Badge>
-            <h1 className="mt-5 text-5xl font-black leading-tight text-medoxy-text md:text-7xl">{division.name}</h1>
+            <h1 className="mt-5 text-4xl font-black leading-tight text-medoxy-text [overflow-wrap:anywhere] sm:text-5xl md:text-7xl">{division.name}</h1>
             <p className="mt-6 text-xl leading-9 text-medoxy-muted">{division.description}</p>
             <p className="mt-4 max-w-3xl text-sm font-semibold leading-6 text-medoxy-muted">
               Categories are provided for B2B catalogue navigation and do not establish an approved indication, product
